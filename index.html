@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Winter Portfolio — A Collection of Frozen Beauty</title>
+<meta name="description" content="Winter Portfolio — a photography gallery celebrating frozen landscapes, holiday moments, and the quiet beauty of the coldest months.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo">
+      <span class="logo-icon" aria-hidden="true">&#10052;</span>
+      <span class="logo-text">Winter</span>
+    </a>
+
+    <nav class="nav" id="siteNav">
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+        <li><a href="#gallery" class="nav-link" data-nav="gallery">Gallery</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HOME / HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="heroBg">
+      <div class="hero-bg-slide active" style="background-image:url('images/hero-forest.jpg')"></div>
+      <div class="hero-bg-slide" style="background-image:url('images/gallery-mountain-night.jpg')"></div>
+      <div class="hero-bg-slide" style="background-image:url('images/gallery-autumn-road.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Winter Moments</h1>
+      <p class="hero-subtitle">A Collection of Frozen Beauty</p>
+    </div>
+    <a href="#gallery" class="scroll-cue" aria-label="Scroll down to gallery"><span></span></a>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+
+      <div class="gallery-filters" role="tablist" aria-label="Filter gallery by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="landscapes" role="tab" aria-selected="false">Landscapes</button>
+        <button class="filter-btn" data-filter="decorations" role="tab" aria-selected="false">Decorations</button>
+        <button class="filter-btn" data-filter="food" role="tab" aria-selected="false">Food</button>
+        <button class="filter-btn" data-filter="family" role="tab" aria-selected="false">Family</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <figure class="gallery-item tall" data-category="landscapes">
+          <img src="images/gallery-pine-forest.jpg" alt="Snow-covered pine forest beside a frozen lake, falling snow" loading="lazy">
+          <figcaption>
+            <span class="item-title">Snowy Pine Forest</span>
+            <span class="item-category">Landscapes</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="decorations">
+          <img src="images/gallery-winter-berries.jpg" alt="Winter berries and dried leaves arranged on a white surface" loading="lazy">
+          <figcaption>
+            <span class="item-title">Ornament Detail</span>
+            <span class="item-category">Decorations</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="food">
+          <img src="images/gallery-hot-cocoa.jpg" alt="Hot cocoa being poured into a mug" loading="lazy">
+          <figcaption>
+            <span class="item-title">Winter Warmth</span>
+            <span class="item-category">Food</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="landscapes">
+          <img src="images/gallery-mountain-night.jpg" alt="Snow-capped mountain peaks under a starry night sky" loading="lazy">
+          <figcaption>
+            <span class="item-title">Mountain Nightfall</span>
+            <span class="item-category">Landscapes</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item tall" data-category="landscapes">
+          <img src="images/gallery-autumn-road.jpg" alt="A foggy forest road lined with golden autumn trees" loading="lazy">
+          <figcaption>
+            <span class="item-title">The Quiet Road</span>
+            <span class="item-category">Landscapes</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="family">
+          <img src="images/gallery-friends-sunset.jpg" alt="Friends laughing together outdoors at sunset" loading="lazy">
+          <figcaption>
+            <span class="item-title">Friends at Sunset</span>
+            <span class="item-category">Family</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="decorations">
+          <img src="images/gallery-holiday-lights.jpg" alt="Red ornaments and a stocking hanging on a Christmas tree" loading="lazy">
+          <figcaption>
+            <span class="item-title">Holiday Lights</span>
+            <span class="item-category">Decorations</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="food">
+          <img src="images/gallery-sweet-treats.jpg" alt="Assorted iced donuts on a pink and blue background" loading="lazy">
+          <figcaption>
+            <span class="item-title">Sweet Treats</span>
+            <span class="item-category">Food</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="family">
+          <img src="images/gallery-campfire.jpg" alt="Group gathered around a campfire at dusk under a starry sky" loading="lazy">
+          <figcaption>
+            <span class="item-title">Fireside Gathering</span>
+            <span class="item-category">Family</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="family">
+          <img src="images/gallery-classroom.jpg" alt="A child and teacher reading together at a classroom desk" loading="lazy">
+          <figcaption>
+            <span class="item-title">Winter Together</span>
+            <span class="item-category">Family</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="decorations">
+          <img src="images/gallery-gift.jpg" alt="A hand offering a wrapped gift tied with string" loading="lazy">
+          <figcaption>
+            <span class="item-title">Gift of Giving</span>
+            <span class="item-category">Decorations</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="food">
+          <img src="images/gallery-donuts-eggs.jpg" alt="A stack of glazed donuts with speckled candy eggs" loading="lazy">
+          <figcaption>
+            <span class="item-title">Morning Donuts</span>
+            <span class="item-category">Food</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title center">About</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that blankets the world during the coldest months.</p>
+          <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I aim to preserve the fleeting magic of winter — the way light dances on ice crystals, the cozy comfort of holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
+          <p>My photography has been featured in various publications and exhibitions, and I continue to explore new ways to capture the essence of winter's wonder.</p>
+        </div>
+        <div class="about-image">
+          <img src="images/about-palette.jpg" alt="An artist's paint palette with a brush" loading="lazy">
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Photos Captured</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title center">Get in Touch</h2>
+      <p class="section-subtitle center">Let's work together to capture your winter moments</p>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="btn-send">Send Message</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info">
+        <a href="mailto:hello@winterportfolio.com" class="contact-info-item">
+          <span class="info-icon" aria-hidden="true">&#9993;</span> hello@winterportfolio.com
+        </a>
+        <a href="tel:+15551234567" class="contact-info-item">
+          <span class="info-icon" aria-hidden="true">&#9742;</span> +1 (555) 123-4567
+        </a>
+        <span class="contact-info-item">
+          <span class="info-icon" aria-hidden="true">&#128205;</span> Colorado, USA
+        </span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Winter Portfolio · Coded by Zohaib Haider</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
